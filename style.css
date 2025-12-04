@@ -1,0 +1,95 @@
+body {
+    background: #111;
+    color: #fff;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background: #e50914;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#search {
+    width: 90%;
+    padding: 12px;
+    margin: 15px auto;
+    display: block;
+    border-radius: 6px;
+}
+
+/* Movie Cards */
+.grid {
+    display: grid;
+    padding: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.movie-card {
+    background: #222;
+    padding: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    background: #333;
+}
+
+/* Watchlist Sidebar */
+.sidebar {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 26%;
+    background: #000;
+    height: 100vh;
+    padding: 15px;
+    overflow-y: auto;
+}
+.sidebar h2 {
+    color: #e50914;
+}
+li {
+    background: #222;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 5px;
+    position: relative;
+}
+.remove {
+    float: right;
+    cursor: pointer;
+    color: red;
+}
+
+/* Details Page */
+.details-box {
+    background: #222;
+    margin: 40px;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+button {
+    background: #e50914;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.success {
+    color: #00ff9d;
+    font-size: 18px;
+    margin-top: 10px;
+}
